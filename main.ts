@@ -16,8 +16,11 @@
 // +$28.98 with 3 trades and a bigger drawdown. Cooldown 0-10 makes no
 // difference on dev (single trade); 5 bars keeps re-entries honest.
 //
-// Dev grade (grade-local, process driver): net PnL +$36.51, 1 trade,
-// maxDD $20.45 (2.04%), fees $0.81, exposure 89.2%, 2x-fees PnL +$35.68.
+// Dev grade (grade-local, process driver, confirmed over two runs):
+// net PnL +$36.509126, 1 trade, maxDD 1.9393%, fees $0.814770, exposure
+// 89.17%, 2x-fees PnL +$35.680979, 0 rejected, guardrails met.
+// action_log_sha256 28cb13d0a502040d6ad595669b4df6ef361b65007ad4b8f3341e874931386b97
+// (identical across both runs; L1 regrade reproduced byte for byte).
 // One round trip: buy fill bar 156 ~$58,205.80, flattened at the end
 // ~$60,379. H1 +$35.44, H2 -$6.52 standalone (flat-window entry risk,
 // bounded by the 250bp trail). Deterministic: exact integer arithmetic on
